@@ -16,14 +16,19 @@ public class Ejemplo001 {
      */
     public static void main(String[] args) {
         String cadenaFinal = "";
-        for (int i = 1; i <= 10; i++) {
-            
-            cadenaFinal = String.format("%s%d", 
+        for (int i = 11; i <= 10; i++) {
+    
+            cadenaFinal = String.format("%s%d\n", 
                     cadenaFinal,i);
         }
+        /*
+            No puedo ingresar al primer for porque 11 no es <= 10, solo no entra
+        y la consola muestra una serie numérica del 1 al 10 y no muestro el
+        segundo for.
+        */
         
         for (int i = 1; i < 11; i++) {
-            cadenaFinal = String.format("%s%d", 
+            cadenaFinal = String.format("%s%d\n", 
                     cadenaFinal,i);
         }
         

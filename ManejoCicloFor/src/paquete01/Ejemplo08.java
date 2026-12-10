@@ -20,6 +20,10 @@ public class Ejemplo08 {
             System.out.println();
         }
         
+       /*
+        Hay el signo de * durante 5 líneas en orden desde 1 hasta el 5.
+        */
+        
         
     }
 }
